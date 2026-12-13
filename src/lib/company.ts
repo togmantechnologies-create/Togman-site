@@ -55,12 +55,7 @@ export const VALUES = [
 ] as const;
 
 export const EXECUTIVES = [
-  {
-    name: "Azubike Iloh",
-    role: "Chairman / Non-Executive Director",
-    summary: "Provides board-level leadership and strategic oversight.",
-    photo: "https://hercules-cdn.com/file_dPXhvWo08nM2V0ULMGFrtGIg",
-  },
+  
   {
     name: "Mazino Esi",
     role: "Founder & Chief Executive Officer / Executive Director",

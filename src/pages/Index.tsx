@@ -38,8 +38,8 @@ const HOME_METHOD = ["Discover", "Design", "Deliver", "Improve"] as const;
 
 export default function Index() {
   usePageMeta(
-    "Togman Technologies | Digital Solutions, IT Infrastructure & Business Consulting",
-    "Togman Technologies helps businesses and institutions with digital solutions, IT infrastructure, connected business systems and strategic consulting.",
+    "Togman Technologies | Global Technology & Talent Solutions",
+    "Digital solutions, IT infrastructure, cybersecurity and global tech talent-as-a-service for businesses across Africa, the UK, US, Canada and Europe.",
   );
 
   return (
